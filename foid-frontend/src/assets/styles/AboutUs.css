@@ -1,16 +1,15 @@
-
 /* =========================================
    ABOUT US - ROOT VARIABLES
 ========================================= */
 
 :root {
-  --primary: #FF6F00;
-  --secondary-cool: #00695C;
-  --secondary-bold: #3949AB;
+  --primary: #ff6f00;
+  --secondary-cool: #00695c;
+  --secondary-bold: #3949ab;
 
   --text-primary: #212121;
   --text-secondary: #616161;
-  --text-on-dark: #FFFFFF;
+  --text-on-dark: #ffffff;
 
   --background-main: #fafafa;
   --background-section: #f5f5f5;
@@ -37,7 +36,6 @@
   --content-width: 1440px;
 }
 
-
 /* =========================================
    GLOBAL ABOUT US STYLING
 ========================================= */
@@ -60,7 +58,6 @@
   overflow-wrap: break-word;
 }
 
-
 /* =========================================
    MAIN CONTAINER
 ========================================= */
@@ -71,7 +68,6 @@
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 2.5rem);
 }
-
 
 /* =========================================
    FIRST CONTENT SECTION
@@ -117,7 +113,6 @@
   line-height: 1.8;
 }
 
-
 /* =========================================
    SECOND CONTENT SECTION
 ========================================= */
@@ -128,7 +123,6 @@
   flex-direction: column;
   gap: clamp(1rem, 2vw, 1.5rem);
 }
-
 
 /* =========================================
    SERVICE AREA
@@ -190,7 +184,6 @@
   line-height: 1.7;
 }
 
-
 /* =========================================
    NOTE AND CONTACT CONTAINER
 ========================================= */
@@ -203,7 +196,6 @@
   align-items: center;
   gap: clamp(1rem, 2vw, 2rem);
 }
-
 
 /* =========================================
    NOTE CARD
@@ -229,7 +221,6 @@
   line-height: 1.7;
 }
 
-
 /* =========================================
    DISCOVER MORE AND CALL AREA
 ========================================= */
@@ -243,7 +234,6 @@
   flex-wrap: nowrap;
   gap: 1rem;
 }
-
 
 .aboutus-discover-more {
   display: flex;
@@ -286,11 +276,6 @@
   outline-offset: 3px;
 }
 
-
-/* =========================================
-   CALL AREA
-========================================= */
-
 .aboutus-call-area {
   min-width: 0;
 }
@@ -312,14 +297,7 @@
   line-height: 1.5;
 }
 
-
-/* =========================================
-   LARGE DESKTOP
-   1920px AND ABOVE
-========================================= */
-
 @media screen and (min-width: 1920px) {
-
   .aboutus-container {
     max-width: 1600px;
     padding: 5rem 4rem;
@@ -332,31 +310,15 @@
   .aboutus-text {
     font-size: 1.2rem;
   }
-
 }
 
-
-/* =========================================
-   DESKTOP
-   1440px - 1919px
-========================================= */
-
 @media screen and (min-width: 1440px) and (max-width: 1919px) {
-
   .aboutus-container {
     padding: 3.5rem;
   }
-
 }
 
-
-/* =========================================
-   LAPTOP
-   1024px - 1439px
-========================================= */
-
 @media screen and (min-width: 1024px) and (max-width: 1439px) {
-
   .aboutus-container {
     padding: 2.5rem;
   }
@@ -368,17 +330,8 @@
   .aboutus-with-text-third-container {
     justify-content: flex-start;
   }
-
 }
-
-
-/* =========================================
-   TABLET
-   768px - 1023px
-========================================= */
-
 @media screen and (min-width: 768px) and (max-width: 1023px) {
-
   .aboutus-container {
     padding: 2rem;
   }
@@ -398,17 +351,8 @@
   .aboutus-with-text-third-container {
     justify-content: space-between;
   }
-
 }
-
-
-/* =========================================
-   MOBILE
-   481px - 767px
-========================================= */
-
 @media screen and (min-width: 481px) and (max-width: 767px) {
-
   .aboutus-container {
     padding: 1.5rem;
   }
@@ -429,17 +373,9 @@
     justify-content: space-between;
     align-items: center;
   }
-
 }
 
-
-/* =========================================
-   SMALL MOBILE
-   320px - 480px
-========================================= */
-
 @media screen and (max-width: 480px) {
-
   .aboutus-container {
     padding: 1rem;
   }
@@ -507,17 +443,8 @@
   .call-item {
     font-size: 0.9rem;
   }
-
 }
-
-
-/* =========================================
-   EXTRA SMALL DEVICES
-   BELOW 360px
-========================================= */
-
 @media screen and (max-width: 359px) {
-
   .aboutus-container {
     padding: 0.75rem;
   }
@@ -538,5 +465,4 @@
     padding: 0.7rem 0.8rem;
     font-size: 0.85rem;
   }
-
 }

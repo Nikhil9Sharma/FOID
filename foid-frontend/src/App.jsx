@@ -1,51 +1,83 @@
-import React from 'react';
+import React, { lazy, Suspense } from "react";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Navigate
+} from "react-router-dom";
 
-import { BrowserRouter } from 'react-router-dom';
-import {Routes,Route,} from 'react-router-dom';
+import Navbar from "./components/common/Navbar/Navbar";
+import Footer from "./components/common/Footer/Footer";
 
-import Navbar from './components/common/Navbar/Navbar';
-import Footer from './components/common/Footer/Footer';
+import NavbarUpperPart from "./components/NavbarUpperPart";
+import AboutUs from "./components/AboutUs";
+import Ourteam from "./components/Ourteam";
 
-import NavbarUpperPart from './components/NavbarUpperPart';
-import AboutUs from './components/AboutUs';
-import Ourteam from './components/Ourteam';
+import Learnsection from "./components/home/learnSection/Learnsection";
+import Event from "./components/home/EventSection/Event";
 
-import Learnsection from './components/home/learnSection/Learnsection';
-import Event from './components/home/EventSection/Event';
+// Lazy Loading
+const Mainevent = lazy(() => import("./pages/Events/Mainevent"));
+const MainaboutUs = lazy(() => import("./pages/AboutUs/MainaboutUs"));
+const MainEducation = lazy(() => import("./pages/Education/MainEducation"));
 
-import MainaboutUs from './pages/AboutUs/MainaboutUs';
-import MainEducation from './pages/Education/MainEducation';
-import Mainevent from './pages/Events/Mainevent';
-import Login from './pages/Login/Login';
-import Signup from './pages/Signup/Signup';
+const Login = lazy(() => import("./pages/Login/Login"));
+const SignUp = lazy(() => import("./pages/Signup/Signup"));
 
-import JoiningForm from './components/JoiningForm';
-
+const JoiningForm = lazy(() => import("./components/JoiningForm"));
+const NotFound = lazy(() => import("./pages/Errors/NotFound"));
 
 export default function App() {
   return (
-  <>
-  <BrowserRouter>
-  <div className='foid-app'>
-    <NavbarUpperPart/>
-    <Navbar/>
-      <Routes>
-        <Route path='/' element={
-          <>
-            <Learnsection/>
-            <Event/>
-            <AboutUs/>
-            <Ourteam/>
-        </>}/>
-        <Route path="/MainEducation"element={<MainEducation/>}/>
-        <Route path="/Mainevent"    element={<Mainevent/>}/>
-        <Route path="/MainaboutUs"  element={<MainaboutUs/>} />
-      </Routes>
-    <Signup/>
-    <Footer/>
-    </div>
-  </BrowserRouter>
-  </>
+    <BrowserRouter>
+      <div className="foid-app">
+
+        <NavbarUpperPart />
+        <Navbar />
+
+        <Suspense
+          fallback={
+            <p style={{ padding: "2rem" }}>
+              Loading...
+            </p>
+          }
+        >
+
+          <Routes>
+
+            <Route
+              path="/"
+              element={
+                <>
+                  <Learnsection />
+                  <Event />
+                  <AboutUs />
+                  <Ourteam />
+                </>
+              }
+            />
+
+            <Route path="/education" element={<MainEducation />} />
+
+            <Route path="/events" element={<Mainevent />} />
+
+            <Route path="/about" element={<MainaboutUs />} />
+
+            <Route path="/login" element={<Login />} />
+
+            <Route path="/signup" element={<SignUp />} />
+
+            <Route path="/joining-form" element={<JoiningForm />} />
+
+            <Route path="*" element={<NotFound />} />
+
+          </Routes>
+
+        </Suspense>
+
+        <Footer />
+
+      </div>
+    </BrowserRouter>
   );
 }
-
