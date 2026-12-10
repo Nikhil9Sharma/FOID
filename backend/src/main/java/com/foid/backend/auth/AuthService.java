@@ -101,15 +101,16 @@ public class AuthService {
 
     private AuthResponse buildResponse(User user, String refreshToken) {
         return AuthResponse.of(
-                jwtService.generateAccessToken(user),
-                refreshToken,
-                jwtService.getAccessTokenExpirationSeconds(),
-                new AuthResponse.UserInfo(
-                        user.getId(),
-                        user.getName(),
-                        user.getEmail(),
-                        user.getRole().name())
-        );
+        jwtService.generateAccessToken(user.getEmail()),
+        refreshToken,
+        jwtService.getExpiresInSeconds(),
+        new AuthResponse.UserInfo(
+                user.getId(),
+                user.getName(),
+                user.getEmail(),
+                user.getRole().name()
+        )
+);
     }
 
     private String normalize(String email) {

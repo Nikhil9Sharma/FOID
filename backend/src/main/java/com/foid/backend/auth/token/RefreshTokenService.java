@@ -1,6 +1,6 @@
 package com.foid.backend.auth.token;
 
-import com.foid.backend.exception.BadRequestException;
+import com.foid.backend.shared.error.BadRequestException;
 import com.foid.backend.users.User;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

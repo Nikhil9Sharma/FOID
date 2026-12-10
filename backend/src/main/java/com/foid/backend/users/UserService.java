@@ -1,6 +1,6 @@
 package com.foid.backend.users;
 
-import com.foid.backend.exception.ResourceNotFoundException;
+import com.foid.backend.shared.error.ResourceNotFoundException;
 import com.foid.backend.users.dto.UpdateUserRequest;
 import com.foid.backend.users.dto.UserResponse;
 import org.springframework.data.domain.Page;

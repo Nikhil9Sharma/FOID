@@ -4,7 +4,7 @@ import com.foid.backend.auth.dto.responses.AuthResponse;
 import com.foid.backend.auth.dto.requests.LoginRequest;
 import com.foid.backend.auth.dto.requests.RefreshRequest;
 import com.foid.backend.auth.dto.requests.RegisterRequest;
-import com.foid.backend.common.ApiResponse;
+import com.foid.backend.auth.dto.responses.ApiResponse;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
