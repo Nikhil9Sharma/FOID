@@ -1,4 +1,4 @@
-package com.foid.backend.Config;
+package com.foid.backend.config;
 
 public class JwtConfig {
 }
